@@ -114,7 +114,6 @@ On Windows, compare `Get-FileHash <file> -Algorithm SHA256` against `SHA256SUMS`
 - Optional: send torrents to your own debrid account (experimental), or ask the assistant with your own AI key.
 - Dark, dim and light themes, with three font styles.
 
-Want the details? Read [How Maglev works](handbook/README.md).
 
 ## Comparison
 
